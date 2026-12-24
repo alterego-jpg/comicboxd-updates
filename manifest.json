@@ -1,12 +1,16 @@
 {
-  "otaHash": "24e5cf509ee8",
-  "webBuildHash": "7de1fd584465",
+  "otaHash": "1d223fc2e4bf",
+  "webBuildHash": "1378a5d7ec2b",
   "version": "1.0.0",
+  "commit": "ac77d524b20756c9404290312ed8c2e223f9b8fd",
+  "builtAt": "2026-12-24T17:15:20.991Z",
   "fileCount": 99,
-  "commit": "dcbcf56e4d6ba05dc783f642fa06e2d10f8e5af8",
-  "builtAt": "2026-12-24T15:31:09.853Z",
-  "downloadUrl": "https://raw.githubusercontent.com/alterego-jpg/comicboxd-updates/main/desktop-24e5cf509ee8.bin",
-  "webDownloadUrl": "https://raw.githubusercontent.com/alterego-jpg/comicboxd-updates/main/web-7de1fd584465.bin",
-  "sizeBytes": 1890316,
-  "webSizeBytes": 1674864
+  "downloadUrl": "https://raw.githubusercontent.com/alterego-jpg/comicboxd-updates/main/desktop-1d223fc2e4bf.bin",
+  "webDownloadUrl": "https://raw.githubusercontent.com/alterego-jpg/comicboxd-updates/main/web-1378a5d7ec2b.bin",
+  "sizeBytes": 1890457,
+  "webSizeBytes": 1674968,
+  "sha256": "43bcbed21ff6faccb65ee3fe03c157f573156221b8fdecb454a9195194e95b81",
+  "webSha256": "f707c24a8b0d298a5819fc421898026ea75fb3b6a88c1f0067e974dc29498030",
+  "signed": "{\"otaHash\":\"1d223fc2e4bf\",\"webBuildHash\":\"1378a5d7ec2b\",\"version\":\"1.0.0\",\"commit\":\"ac77d524b20756c9404290312ed8c2e223f9b8fd\",\"builtAt\":\"2026-12-24T17:15:20.991Z\",\"fileCount\":99,\"downloadUrl\":\"https://raw.githubusercontent.com/alterego-jpg/comicboxd-updates/main/desktop-1d223fc2e4bf.bin\",\"webDownloadUrl\":\"https://raw.githubusercontent.com/alterego-jpg/comicboxd-updates/main/web-1378a5d7ec2b.bin\",\"sizeBytes\":1890457,\"webSizeBytes\":1674968,\"sha256\":\"43bcbed21ff6faccb65ee3fe03c157f573156221b8fdecb454a9195194e95b81\",\"webSha256\":\"f707c24a8b0d298a5819fc421898026ea75fb3b6a88c1f0067e974dc29498030\"}",
+  "signature": "w0qF6buVY9K2U4HD5l98L0Wd9kKU1scJsePyjNj6rb/RJdHTZpA61RcDCHVQCAHezZH6q/pZCKKuBbiWTAR0BQ=="
 }
