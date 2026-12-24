@@ -1,12 +1,12 @@
 {
-  "otaHash": "7fb643624e9c",
-  "webBuildHash": "4630f35057db",
+  "otaHash": "24e5cf509ee8",
+  "webBuildHash": "7de1fd584465",
   "version": "1.0.0",
   "fileCount": 99,
-  "commit": "26df6926f114a22cbd9659730b4e87d412be860a",
-  "builtAt": "2026-12-23T02:26:49.801Z",
-  "downloadUrl": "https://raw.githubusercontent.com/alterego-jpg/comicboxd-updates/main/desktop-7fb643624e9c.bin",
-  "webDownloadUrl": "https://raw.githubusercontent.com/alterego-jpg/comicboxd-updates/main/web-4630f35057db.bin",
-  "sizeBytes": 1886992,
-  "webSizeBytes": 1671807
+  "commit": "dcbcf56e4d6ba05dc783f642fa06e2d10f8e5af8",
+  "builtAt": "2026-12-24T15:31:09.853Z",
+  "downloadUrl": "https://raw.githubusercontent.com/alterego-jpg/comicboxd-updates/main/desktop-24e5cf509ee8.bin",
+  "webDownloadUrl": "https://raw.githubusercontent.com/alterego-jpg/comicboxd-updates/main/web-7de1fd584465.bin",
+  "sizeBytes": 1890316,
+  "webSizeBytes": 1674864
 }
